@@ -1,4 +1,4 @@
-# 🧬 Mathematical & Biophysical Engine Core (v1.1.0)
+# 🧬 Mathematical & Biophysical Engine Core (v1.0.0)
 
 This documentation provides a rigorous mathematical breakdown of the non-linear physics, electrostatics, and thermodynamics integrated into the **TroPy DNA Chaos** computational pipeline. 
 
